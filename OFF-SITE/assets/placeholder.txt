@@ -1,0 +1,1 @@
+Please replace `logo.png` and `poster.jpg` in this directory with your actual images.
